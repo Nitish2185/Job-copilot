@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T05:31:47Z",
+  "totalOpenJobs": 10869,
+  "companyCount": 166,
+  "skillsVersion": "2026-11-02",
+  "snapshot": {
+    "file": "snapshot.json",
+    "sha256": "77ad2d73ef3a7f59256ea8b35c1f498428f96db302f370adca75abc4512beb5d",
+    "count": 10869
+  },
+  "shards": [
+    {
+      "date": "2026-11-13",
+      "file": "jobs/2026-11-13.json",
+      "count": 243,
+      "sha256": "8d1c12da44c597edf5e29113467bf7269f65360c3f177fdbed44dfff5031a7c8"
+    },
+    {
+      "date": "2026-11-14",
+      "file": "jobs/2026-11-14.json",
+      "count": 40,
+      "sha256": "8db39bdc1a2193965696d8ba4d54e38645232bfc59c1240b89a8faa05a8e975f"
+    },
+    {
+      "date": "2026-11-15",
+      "file": "jobs/2026-11-15.json",
+      "count": 19,
+      "sha256": "1a039225144ae592db2b346e205004dddda036ef6a2408b8713a66817a97289a"
+    },
+    {
+      "date": "2026-11-16",
+      "file": "jobs/2026-11-16.json",
+      "count": 128,
+      "sha256": "83182e970b061e5192fcd261d7e923699edc61e2f8ecf4da4ccf5d8ca557755b"
+    },
+    {
+      "date": "2026-11-17",
+      "file": "jobs/2026-11-17.json",
+      "count": 261,
+      "sha256": "07aa9fd33dbac3f8171def7d478b93257987c9717a3b78d5c149d845c2ec8f82"
+    },
+    {
+      "date": "2026-11-18",
+      "file": "jobs/2026-11-18.json",
+      "count": 306,
+      "sha256": "e0674057d33cf1f31c00272d0f58b6e9dc76c09000769076feaeb38fa6cda568"
+    },
+    {
+      "date": "2026-11-19",
+      "file": "jobs/2026-11-19.json",
+      "count": 311,
+      "sha256": "2fb43a12219e9545e1bdb316ca1cdef94018434a6b0eac74c27fcb54a4cba4bd"
+    },
+    {
+      "date": "2026-11-20",
+      "file": "jobs/2026-11-20.json",
+      "count": 483,
+      "sha256": "27835b529160f15cc6035d5b4a9ba97806429aed254d8e8fbd549007df6fe34e"
+    },
+    {
+      "date": "2026-11-21",
+      "file": "jobs/2026-11-21.json",
+      "count": 51,
+      "sha256": "81e8d9de32f7caca249beceec273d33d3acff5064fe736ec198c5348be5bc4a1"
+    },
+    {
+      "date": "2026-11-22",
+      "file": "jobs/2026-11-22.json",
+      "count": 21,
+      "sha256": "0a69b293ca20bb508e1d9aebe755b50893d3783f262801ba5b5f137dd48a0a2a"
+    },
+    {
+      "date": "2026-11-23",
+      "file": "jobs/2026-11-23.json",
+      "count": 233,
+      "sha256": "153e82dfc4d5ec670ee8c33052cdad6e0d2d5e4b70b6061c6861b1bb20e467c2"
+    },
+    {
+      "date": "2026-11-24",
+      "file": "jobs/2026-11-24.json",
+      "count": 158,
+      "sha256": "66322c2d033ab1eebcfe65066e83cd906dc4ff1ab2abce532d91bfd308e7dd33"
+    },
+    {
+      "date": "2026-11-25",
+      "file": "jobs/2026-11-25.json",
+      "count": 201,
+      "sha256": "5609e714e409438fb5ffc4409c01b43aa3f20d2bad80600f9cbfac310f91f072"
+    },
+    {
+      "date": "2026-11-26",
+      "file": "jobs/2026-11-26.json",
+      "count": 134,
+      "sha256": "5b3bbf36df5e22d89befc6b0044b9eb3de53b3a4a7a2ddc7370e4451a3c22e39"
+    },
+    {
+      "date": "2026-11-27",
+      "file": "jobs/2026-11-27.json",
+      "count": 114,
+      "sha256": "7ccd3962177270891ebaeee3027393080fcc64eff318e1869bf0329bd0ac7896"
+    },
+    {
+      "date": "2026-11-28",
+      "file": "jobs/2026-11-28.json",
+      "count": 13,
+      "sha256": "185dc991f4c082f991af8c471744af6d46ea2ac6c8f8999cd3bb121a146c9a3e"
+    },
+    {
+      "date": "2026-11-29",
+      "file": "jobs/2026-11-29.json",
+      "count": 10,
+      "sha256": "70fdd2691243d3e5daa5437ed7e8cb8cf5354d93403480737336400a0c199ec3"
+    },
+    {
+      "date": "2026-11-30",
+      "file": "jobs/2026-11-30.json",
+      "count": 42,
+      "sha256": "3b6923eb1cd919b90ce2950cd9b043aa63a6a06f9d3ab8870b9f24475bb04174"
+    },
+    {
+      "date": "2026-12-01",
+      "file": "jobs/2026-12-01.json",
+      "count": 149,
+      "sha256": "3231174d56e3616bb9170fc2aededf17b1acd5d4f07d90a95a0033bfc8e1e64f"
+    },
+    {
+      "date": "2026-12-02",
+      "file": "jobs/2026-12-02.json",
+      "count": 215,
+      "sha256": "35512579510b46f8447dc5d42b7d00ef83f41bd1cfa0d7867cb489f604885561"
+    },
+    {
+      "date": "2026-12-03",
+      "file": "jobs/2026-12-03.json",
+      "count": 286,
+      "sha256": "6da0733935b1b87df21a4b12771f748692a6ae1f6a9347af5172846de65fc2d2"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "jobs/2026-12-04.json",
+      "count": 415,
+      "sha256": "dbb1f908057456256723df44baddd3f8e9d311ba9b689dc471887de4f1e1d4be"
+    },
+    {
+      "date": "2026-12-05",
+      "file": "jobs/2026-12-05.json",
+      "count": 57,
+      "sha256": "81cbbda2121220d52b5dcb3765aa7af759cc0215d627a3910d8209fb1562ecf8"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "jobs/2026-12-06.json",
+      "count": 17,
+      "sha256": "e7690e9a3f73e323b6ff1af5f8240a462242f655e49efd6317a35c6139c4f88f"
+    },
+    {
+      "date": "2026-12-07",
+      "file": "jobs/2026-12-07.json",
+      "count": 34,
+      "sha256": "c2746eebb498bdf98a0b9e898837e319f7fda41bc799fad93f85def983be497e"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "jobs/2026-12-08.json",
+      "count": 351,
+      "sha256": "be14a8d036e17bb49506cdbf5fbd934723f0b32fd970d41666820b372bb6d966"
+    },
+    {
+      "date": "2026-12-09",
+      "file": "jobs/2026-12-09.json",
+      "count": 275,
+      "sha256": "8da568e4cc04eec7ae5a058d3d73dc0136d652193c85d66ba8e7693799f693b7"
+    },
+    {
+      "date": "2026-12-10",
+      "file": "jobs/2026-12-10.json",
+      "count": 136,
+      "sha256": "f9e82899c000e234275434d4688260284e41ab8e05e75e7735379d30b507a453"
+    },
+    {
+      "date": "2026-12-11",
+      "file": "jobs/2026-12-11.json",
+      "count": 170,
+      "sha256": "c55862fcbf60159f75dae51c1686c402841cc216e013377a5e4f32140e78ac24"
+    },
+    {
+      "date": "2026-12-12",
+      "file": "jobs/2026-12-12.json",
+      "count": 197,
+      "sha256": "a3aa0cda65ce38dbfb2dd6ea035fe1bc179efb750594be48cca1cd7e16f69214"
+    }
+  ],
+  "closedShards": [
+    {
+      "date": "2026-11-13",
+      "file": "closed/2026-11-13.json",
+      "count": 252
+    },
+    {
+      "date": "2026-11-14",
+      "file": "closed/2026-11-14.json",
+      "count": 19
+    },
+    {
+      "date": "2026-11-15",
+      "file": "closed/2026-11-15.json",
+      "count": 24
+    },
+    {
+      "date": "2026-11-16",
+      "file": "closed/2026-11-16.json",
+      "count": 132
+    },
+    {
+      "date": "2026-11-17",
+      "file": "closed/2026-11-17.json",
+      "count": 286
+    },
+    {
+      "date": "2026-11-18",
+      "file": "closed/2026-11-18.json",
+      "count": 292
+    },
+    {
+      "date": "2026-11-19",
+      "file": "closed/2026-11-19.json",
+      "count": 278
+    },
+    {
+      "date": "2026-11-20",
+      "file": "closed/2026-11-20.json",
+      "count": 407
+    },
+    {
+      "date": "2026-11-21",
+      "file": "closed/2026-11-21.json",
+      "count": 29
+    },
+    {
+      "date": "2026-11-22",
+      "file": "closed/2026-11-22.json",
+      "count": 24
+    },
+    {
+      "date": "2026-11-23",
+      "file": "closed/2026-11-23.json",
+      "count": 215
+    },
+    {
+      "date": "2026-11-24",
+      "file": "closed/2026-11-24.json",
+      "count": 185
+    },
+    {
+      "date": "2026-11-25",
+      "file": "closed/2026-11-25.json",
+      "count": 211
+    },
+    {
+      "date": "2026-11-26",
+      "file": "closed/2026-11-26.json",
+      "count": 132
+    },
+    {
+      "date": "2026-11-27",
+      "file": "closed/2026-11-27.json",
+      "count": 110
+    },
+    {
+      "date": "2026-11-28",
+      "file": "closed/2026-11-28.json",
+      "count": 12
+    },
+    {
+      "date": "2026-11-29",
+      "file": "closed/2026-11-29.json",
+      "count": 7
+    },
+    {
+      "date": "2026-11-30",
+      "file": "closed/2026-11-30.json",
+      "count": 54
+    },
+    {
+      "date": "2026-12-01",
+      "file": "closed/2026-12-01.json",
+      "count": 209
+    },
+    {
+      "date": "2026-12-02",
+      "file": "closed/2026-12-02.json",
+      "count": 226
+    },
+    {
+      "date": "2026-12-03",
+      "file": "closed/2026-12-03.json",
+      "count": 290
+    },
+    {
+      "date": "2026-12-04",
+      "file": "closed/2026-12-04.json",
+      "count": 847
+    },
+    {
+      "date": "2026-12-05",
+      "file": "closed/2026-12-05.json",
+      "count": 40
+    },
+    {
+      "date": "2026-12-06",
+      "file": "closed/2026-12-06.json",
+      "count": 11
+    },
+    {
+      "date": "2026-12-07",
+      "file": "closed/2026-12-07.json",
+      "count": 45
+    },
+    {
+      "date": "2026-12-08",
+      "file": "closed/2026-12-08.json",
+      "count": 426
+    },
+    {
+      "date": "2026-12-09",
+      "file": "closed/2026-12-09.json",
+      "count": 357
+    },
+    {
+      "date": "2026-12-10",
+      "file": "closed/2026-12-10.json",
+      "count": 132
+    },
+    {
+      "date": "2026-12-11",
+      "file": "closed/2026-12-11.json",
+      "count": 171
+    },
+    {
+      "date": "2026-12-12",
+      "file": "closed/2026-12-12.json",
+      "count": 161
+    }
+  ]
+}
